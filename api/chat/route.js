@@ -11,7 +11,7 @@ export async function POST(req) {
 
   } catch (error) {
     return new Response(JSON.stringify({
-      error: "tahia djzair"
+      error: "eurreur veillez réesseyer"
     }), { status: 500 });
   }
 }
